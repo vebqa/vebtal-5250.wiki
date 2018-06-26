@@ -1,5 +1,6 @@
 Commands
 
-| command | description | how to | since |
-| --------|-------------|--------|-------|
-| open    | open a telnet session | open .. | 0.9.1 |
+| command | description                       | example                                                | 
+| --------|-----------------------------------|--------------------------------------------------------|
+| open    | open a telnet session             | open host=CTBTEST;port=992;codepage=1141;ssltype=SSLV3 |
+|         | configured with target properties |
