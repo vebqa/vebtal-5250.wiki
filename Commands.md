@@ -50,6 +50,7 @@ The following key references can be used for commands like "keyPress". The brack
 | F1             | [pf1]       |
 
 # Screen Attributes
+
 | hex code | description             |
 |----------|-------------------------|
 | x20      | Normal                  |
