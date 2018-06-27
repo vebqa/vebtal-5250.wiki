@@ -16,6 +16,8 @@
 
 # Keys
 
+The following key references can be used for commands like "keyPress". The brackets are needed to specify a key, so use [enter] to press the enter key.
+
 | description    | reference   |
 |----------------|-------------|
 | ATTENTION      | [attn]      |
