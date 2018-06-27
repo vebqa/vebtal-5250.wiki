@@ -10,9 +10,9 @@
 | Type            | id=n                              | value                         | type a value into the screenfield with the given number |
 | TypePassword    | id=n                              | value                         | type a password into the screenfield with the given number and mask the log output ||
 | VerifyAttribute | text=string                       | xnn                           | verify the attribute of an textfield, identified by the given text |
-| VerifyText      | row=x,col=y                       | text                          | verify that a given text is located at the given position |
-| WaitForText     | row=x,col=y                       | text                          | wait until a specified text is visible at the given location |
-| WaitForTextNotPresent | row=x,col=y                 | text                          | wait until a specified text is not visible at the given location anymore |
+| VerifyText      | row=x;col=y                       | text                          | verify that a given text is located at the given position |
+| WaitForText     | row=x;col=y;timeout=n             | text                          | wait until a specified text is visible at the given location |
+| WaitForTextNotPresent | row=x;col=y;timeout=n       | text                          | wait until a specified text is not visible at the given location anymore, setup timeout in miliseconds |
 
 # Keys
 
