@@ -1,6 +1,6 @@
 Commands
 
-| command  | description                       | example                                                  | 
+| command  | target                            |value                                                     | 
 | ---------|-----------------------------------|----------------------------------------------------------|
-| open     | open a telnet session             | [open] [host=localhost;port=992;codepage=1141;ssltype=SSLV3] [] |
-| keypress | press a key                       | keyPress [] [f3]
+| open     | host=..;port=..;codepage=<opt>;ssltype=<opt> ||
+| keypress | | [f3] |
