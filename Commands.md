@@ -47,7 +47,10 @@ The following key references can be used for commands like "keyPress". The brack
 | EOF            | [eof]       |
 | ERASE_EOF      | [eraseeof]  |
 | ERASE_FIELD    | [erasefld]  |
-| F1             | [pf1]       |
+| F1             | [f1]        |
+| F2             | [f2]        |
+| F3             | [f3]        |
+| >- F24         | [f24]       |
 
 # Screen Attributes
 
