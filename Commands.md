@@ -4,7 +4,7 @@
 | ----------------|-----------------------------------|-------------------------------|------------------------------|
 | Open            | host=..;port=..;codepage=<opt>;ssltype=<opt> | | open a telnet connection with the given options |
 | KeyPress        |                                   | [key]                         | send a keypress signal       |
-| KeyPressAndWait |                                   | [key]                         | send a keypress signal and wait for the screen being refreshed |
+| KeyPressAndWait | timeout=n                         | [key]                         | send a keypress signal and wait for the screen being refreshed, specify the time to wait with the (optional) timeout property |
 | Pause           | time in miliseconds               |                               | wait for some time...        |
 | StoreText       | row=x;col=y                       | name of variable to store in  | get some text from the screen|
 | Type            | id=n                              | value                         | type a value into the screenfield with the given number |
